@@ -1,5 +1,5 @@
 # Next-work-Devops
-Java web app set up on an EC2 instance
+## Java web app set up on an EC2 instance
 
 # DEVOPS EC2
 
