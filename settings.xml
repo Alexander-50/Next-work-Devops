@@ -1,0 +1,39 @@
+<settings>
+<!-- Add your server to the list of servers to your settings.xml -->
+<servers>
+  <server>
+    <id>nextwork-devops-cicd-nextwork-devops-cicd</id>
+    <username>aws</username>
+    <password>${env.CODEARTIFACT_AUTH_TOKEN}</password>
+  </server>
+</servers>
+
+
+
+<!--Add a profile containing your repository to your settings.xml. -->
+<profiles>
+  <profile>
+    <id>nextwork-devops-cicd-nextwork-devops-cicd</id>
+    <activation>
+      <activeByDefault>true</activeByDefault>
+    </activation>
+    <repositories>
+      <repository>
+        <id>nextwork-devops-cicd-nextwork-devops-cicd</id>
+        <url>https://nextwork-devops-cicd-012751250384.d.codeartifact.ap-south-1.amazonaws.com/maven/nextwork-devops-cicd/</url>
+      </repository>
+    </repositories>
+  </profile>
+</profiles>
+
+<!--Set a mirror in your settings.xml that captures all connections and routes them to your repository instead of a public repository. -->
+
+<mirrors>
+  <mirror>
+    <id>nextwork-devops-cicd-nextwork-devops-cicd</id>
+    <name>nextwork-devops-cicd-nextwork-devops-cicd</name>
+    <url>https://nextwork-devops-cicd-012751250384.d.codeartifact.ap-south-1.amazonaws.com/maven/nextwork-devops-cicd/</url>
+    <mirrorOf>*</mirrorOf>
+  </mirror>
+</mirrors>
+</settings>
