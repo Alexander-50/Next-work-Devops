@@ -4,6 +4,7 @@ phases:
   install:
     runtime-versions:
       java: corretto8
+
   pre_build:
     commands:
       - echo Initializing environment
@@ -20,11 +21,12 @@ phases:
       - echo "Build started on `date`"
       - mvn -s settings.xml compile
       - echo "====== BUILD PHASE COMPLETE ======"
-	
+
   post_build:
     commands:
       - echo Build completed on `date`
       - mvn -s settings.xml package
+
 artifacts:
   files:
     - target/nextwork-web-project.war
