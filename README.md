@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # AWS End-to-End CI/CD Pipeline for a Java Web Application
 
 An automated CI/CD workflow built with AWS developer tools to retrieve application source code from GitHub, build and package the application, and deploy the resulting artifact to an Amazon EC2 web server.
@@ -105,59 +104,4 @@ This project was completed by following and extending the **NextWork DevOps proj
 ## Conclusion
 
 This project brought together the core stages of an AWS-based CI/CD workflow. GitHub provides source control, CodePipeline coordinates the workflow, CodeBuild produces the application artifact, and CodeDeploy releases it to an EC2-hosted web application. CodeArtifact, Amazon S3, CloudFormation, IAM, and CloudWatch support dependency management, artifact storage, infrastructure provisioning, access control, and build monitoring.
-
 The implementation provided practical experience configuring AWS developer services, troubleshooting IAM and build/deployment failures, validating automated deployments, and testing rollback behaviour.
-=======
-# Next-work-Devops
-## Java web app set up on an EC2 instance
-
-# DEVOPS EC2
-
-The outcome of creating this ec2 was for managing a Apache maven : java based web application.
-
-
-we have 2 branches 
-- main
-- master
-
-
-in the master branch , we update the web-app , and requests PR to main , then we reviews the code, compares and merges it to main branch
-
-
-
-```
-Developer A
-    │
-    │ writes code
-    ▼
-┌─────────────┐
-│ master      │
-│ development │
-└──────┬──────┘
-       │
-       │ push
-       ▼
-   ┌─────────┐
-   │ GitHub  │
-   └────┬────┘
-        │
-        │ Compare changes
-        ▼
-┌─────────────────┐
-│ Pull Request    │
-│ master → main   │
-└────────┬────────┘
-         │
-         │ code review
-         ▼
-┌─────────────────┐
-│ Approve & Merge │
-└────────┬────────┘
-         │
-         ▼
-┌─────────────┐
-│ main        │
-│ stable code │
-└─────────────┘
-```
->>>>>>> 2a1edb72043d8762e033c192a57f5643c38e0d5e
